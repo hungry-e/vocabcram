@@ -35,7 +35,6 @@ const VOCAB_DATA = [
     { kanji: "火曜日", reading: "かようび", english: "Tuesday" },
     { kanji: "生まれる", reading: "生まれる", english: "to be born" },
     { kanji: "生", reading: "なま", english: "fresh/raw/live" },
-    { kanji: "汚い", reading: "きたない", english: "dirty" },
     { kanji: "今週", reading: "こんしゅう", english: "this week" },
     { kanji: "仕事", reading: "しごと", english: "job/work" },
     { kanji: "近い", reading: "ちかい", english: "near/close" },
@@ -50,4 +49,13 @@ const VOCAB_DATA = [
     { kanji: "暖かい", reading: "あたたかい", english: "warm/mild/genial" },
     { kanji: "怖い", reading: "こわい", english: "scary" },
     { kanji: "遠い", reading: "とおい", english: "far/distant" }
+	{ kanji: "難しい", reading: "むずかしい", english: "difficult/hard" },
+	{ kanji: "とても", reading: "とても", english: "very" },
+	{ kanji: "鞄", reading: "かばん", english: "bag" },
+	{ kanji: "絵", reading: "え", english: "picture/artwork" },
+	{ kanji: "女の人", reading: "おんなのひと", english: "woman" },
+	{ kanji: "暇", reading: "ひま", english: "free time/not busy" },
+	{ kanji: "静か", reading: "しずか", english: "quiet" },
+	{ kanji: "大切", reading: "たいせつ", english: "important/precious" },
+	{ kanji: "授業", reading: "じゅぎょう", english: "class/lesson" }
 ];
