@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japanese Mix & Match</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="control-frame">
+            <div class="round-label" id="roundLabel">Round 1/16</div>
+            <label class="switch-container">
+                <input type="checkbox" id="kanjiSwitch">
+                <span class="switch-label">Use Kanji</span>
+            </label>
+        </div>
+
+        <div class="main-frame">
+            <div class="column left-column" id="leftColumn"></div>
+            <div class="column right-column" id="rightColumn"></div>
+        </div>
+
+        <div class="completion-screen" id="completionScreen">
+            <h2>Session Complete! 🎉</h2>
+            <p>Great job practicing your vocabulary!</p>
+            <button class="restart-btn" onclick="location.reload()">Start New Session</button>
+        </div>
+    </div>
+
+    <script src="vocab.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
