@@ -49,13 +49,13 @@ const VOCAB_DATA = [
     { kanji: "暖かい", reading: "あたたかい", english: "warm/mild/genial" },
     { kanji: "怖い", reading: "こわい", english: "scary" },
     { kanji: "遠い", reading: "とおい", english: "far/distant" },
-	{ kanji: "難しい", reading: "むずかしい", english: "difficult/hard" },
-	{ kanji: "とても", reading: "とても", english: "very" },
-	{ kanji: "鞄", reading: "かばん", english: "bag" },
-	{ kanji: "絵", reading: "え", english: "picture/artwork" },
-	{ kanji: "女の人", reading: "おんなのひと", english: "woman" },
-	{ kanji: "暇", reading: "ひま", english: "free time/not busy" },
-	{ kanji: "静か", reading: "しずか", english: "quiet" },
-	{ kanji: "大切", reading: "たいせつ", english: "important/precious" },
-	{ kanji: "授業", reading: "じゅぎょう", english: "class/lesson" }
+    { kanji: "難しい", reading: "むずかしい", english: "difficult/hard" },
+    { kanji: "とても", reading: "とても", english: "very" },
+    { kanji: "鞄", reading: "かばん", english: "bag" },
+    { kanji: "絵", reading: "え", english: "picture/artwork" },
+    { kanji: "女の人", reading: "おんなのひと", english: "woman" },
+    { kanji: "暇", reading: "ひま", english: "free time/not busy" },
+    { kanji: "静か", reading: "しずか", english: "quiet" },
+    { kanji: "大切", reading: "たいせつ", english: "important/precious" },
+    { kanji: "授業", reading: "じゅぎょう", english: "class/lesson" }
 ];
