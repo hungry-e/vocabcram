@@ -48,7 +48,7 @@ const VOCAB_DATA = [
     { kanji: "長い", reading: "ながい", english: "long" },
     { kanji: "暖かい", reading: "あたたかい", english: "warm/mild/genial" },
     { kanji: "怖い", reading: "こわい", english: "scary" },
-    { kanji: "遠い", reading: "とおい", english: "far/distant" }
+    { kanji: "遠い", reading: "とおい", english: "far/distant" },
 	{ kanji: "難しい", reading: "むずかしい", english: "difficult/hard" },
 	{ kanji: "とても", reading: "とても", english: "very" },
 	{ kanji: "鞄", reading: "かばん", english: "bag" },
